@@ -45,4 +45,17 @@ main#app[data-screen="홈"]{background:none}
 .theme-symbol{font-size:23px;width:27px;text-align:center}.theme-option b,.theme-option small{display:block}.theme-option small{margin-top:3px}.theme-note{font-size:12px}
 :root[data-theme=dark] .home-open,:root[data-theme=dark] .headicon,:root[data-theme=dark] .lockbtn{color:var(--ink)!important}
 @media(max-width:360px){.pingu-dashboard{padding-inline:8px}.pingu-dashboard .welcome{min-height:140px!important}.pingu-dashboard .welcome h2{font-size:17px}.pingu-dashboard .metrics small{font-size:11px}}
+
+/* V1.2: transparent clay mascots, no image-card framing */
+.hero:not(.welcome){background:transparent!important;overflow:visible;padding:20px 12px 10px!important;margin:0!important;border:0;box-shadow:none}
+.hero:not(.welcome) h1{margin:4px 0 6px;font-size:clamp(36px,9vw,46px)}
+.hero:not(.welcome) p{margin:0 0 14px;line-height:1.6}
+.login-mascot,.greeting img,.pingu-dashboard .welcome img.home-mascot{background:transparent!important;border:0!important;border-radius:0!important;mask-image:none!important;-webkit-mask-image:none!important;mix-blend-mode:normal!important;object-fit:contain!important;box-shadow:none!important;filter:drop-shadow(0 6px 5px rgba(0,0,0,.12))}
+.login-mascot{width:82%!important;max-width:300px!important;height:auto!important;max-height:220px!important;margin:12px auto 4px!important}
+.greeting img{width:min(76%,310px)!important;height:auto!important;max-height:260px!important}
+.greeting:after{display:none}
+.pingu-dashboard .welcome{gap:8px;padding:16px 6px!important;min-height:160px!important;overflow:visible}
+.pingu-dashboard .welcome img.home-mascot{width:43%;max-width:205px;aspect-ratio:auto;height:clamp(118px,35vw,170px);flex:none;object-position:center bottom}
+:root[data-theme=dark] .login-mascot,:root[data-theme=dark] .greeting img,:root[data-theme=dark] .pingu-dashboard .welcome img.home-mascot{filter:drop-shadow(0 4px 7px rgba(190,205,235,.17))}
+@media(max-width:360px){.pingu-dashboard .welcome{min-height:138px!important;padding:10px 2px!important}.pingu-dashboard .welcome img.home-mascot{height:115px}}
 </style><main id="app"></main><nav id="nav" hidden></nav><script src="market.js"></script><script src="app.js"></script></html>
